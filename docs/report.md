@@ -19,7 +19,7 @@ in
 
 | Sl. No. | Student Name | USN |
 | :---: | :--- | :--- |
-| 1 | CHIRAG .M | 1BM26CD089 |
+| 1 | Chirag .M | 1BM26CD089 |
 | 2 | Himanshu | 1BM26CD119 |
 | 3 | Gagana m | 1BM26CD165 |
 
@@ -41,11 +41,11 @@ Bull Temple Road, Basavanagudi, Bangalore – 560 019
 
 </div>
 
-We, **CHIRAG .M, Himanshu, and Gagana m**, students of **1st Semester, B.E.**, Department of **CSE (DS)**, B.M.S. College of Engineering, Bangalore, hereby declare that this AAT Project entitled **"Cryptocurrency Price Change Calculator (`cryptoDashboard`)"** has been carried out in the Department of CSE (DS), B.M.S. College of Engineering, Bangalore during the academic semester **SEPT 2026 – JAN 2027**. We also declare that, to the best of our knowledge and belief, the AAT Project report is not part of any other report submitted by any other students.
+We, **Chirag .M, Himanshu, and Gagana m**, students of **1st Semester, B.E.**, Department of **CSE (DS)**, B.M.S. College of Engineering, Bangalore, hereby declare that this AAT Project entitled **"Cryptocurrency Price Change Calculator (`cryptoDashboard`)"** has been carried out in the Department of CSE (DS), B.M.S. College of Engineering, Bangalore during the academic semester **SEPT 2026 – JAN 2027**. We also declare that, to the best of our knowledge and belief, the AAT Project report is not part of any other report submitted by any other students.
 
 | Sl. No. | Student Name | Student Signature |
 | :---: | :--- | :--- |
-| 1 | CHIRAG .M | ______________________ |
+| 1 | Chirag .M | ______________________ |
 | 2 | Himanshu | ______________________ |
 | 3 | Gagana m | ______________________ |
 
@@ -60,14 +60,14 @@ We, **CHIRAG .M, Himanshu, and Gagana m**, students of **1st Semester, B.E.**, D
 
 </div>
 
-This is to certify that the project report entitled **"Cryptocurrency Price Change Calculator (`cryptoDashboard`)"** is a bonafide work carried out by **CHIRAG .M** (USN: `1BM26CD089`), **Himanshu** (USN: `1BM26CD119`), and **Gagana m** (USN: `1BM26CD165`), in partial fulfillment of the requirements for the course **Programming Language Course (IPP)** during the academic year **2026–2027**.
+This is to certify that the project report entitled **"Cryptocurrency Price Change Calculator (`cryptoDashboard`)"** is a bonafide work carried out by **Chirag .M** (USN: `1BM26CD089`), **Himanshu** (USN: `1BM26CD119`), and **Gagana m** (USN: `1BM26CD165`), in partial fulfillment of the requirements for the course **Programming Language Course (IPP)** during the academic year **2026–2027**.
 
 The work presented in this report is carried out under my guidance and supervision. To the best of my knowledge, the work reported herein is original and has been completed satisfactorily by the students.
 
 <br>
 
 **Signature of the Faculty in Charge**  
-Preranna  
+Prof. Preranna  
 Department of CSE (Data Science)  
 B.M.S. College of Engineering, Bengaluru
 

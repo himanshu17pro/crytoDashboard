@@ -3,20 +3,20 @@
 This extended script aligns slide-by-slide with [`CryptoDashboard_Presentation.pptx`](../CryptoDashboard_Presentation.pptx) (**10 slides**). It expands upon [`presentation_explanation.md`](presentation_explanation.md) so the full presentation comfortably lasts **at least 5 minutes** (**~6 min 30 sec – 7 min 00 sec** at a natural ~135 words/minute speaking pace, including the live terminal demonstration).
 
 To move sequentially from **Slide 1 to Slide 10** without flipping slides backward while keeping technical coding topics with the most experienced coder, the speaking order is structured as:
-- **1st Speaker — CHIRAG .M (`1BM26CD089`) (Low Coding Experience):** Slides 1–3 *(Title; Introduction, Problem Statement & Objectives; Features & Supported Coins)* — **~2 min 10 sec**
+- **1st Speaker — Chirag .M (`1BM26CD089`) (Low Coding Experience):** Slides 1–3 *(Title; Introduction, Problem Statement & Objectives; Features & Supported Coins)* — **~2 min 10 sec**
 - **2nd Speaker — Gagana m (`1BM26CD165`) (More Coding Experience):** Slides 4–6 *(Python Concepts Used; Algorithm & Flowchart; Implementation Code Walkthrough)* — **~2 min 15 sec**
 - **3rd Speaker — Himanshu (`1BM26CD119`) (Low Coding Experience):** Slides 7–10 *(Price Gain Examples; Price Drop & Live Demo; Conclusion & Future Scope; References & Thank You)* — **~2 min 20 sec** *(including live demo)*
 
 ---
 
-## Part 1: Speaker 1 — CHIRAG .M (`1BM26CD089`) — Project Introduction, Objectives & Coin Dataset
+## Part 1: Speaker 1 — Chirag .M (`1BM26CD089`) — Project Introduction, Objectives & Coin Dataset
 **Time Slot:** `0:00 – 2:10` *(~2 min 10 sec | ~290 spoken words)*  
 **Slides Covered:** Slides 1, 2, 3  
 
 ### Speaker Script
 
 > **[Slide 1 — Title Slide]**  
-> "Good morning respected faculty and classmates. We are students of **Section CJ**, Department of **Computer Science and Engineering (Data Science)** at **B.M.S. College of Engineering**. My name is **CHIRAG .M**, and along with my teammates **Himanshu** and **Gagana m**, under the guidance of **Preranna, Assistant Professor**, we are presenting our Python AAT project: **Cryptocurrency Price Change Calculator (`cryptoDashboard`)**.
+> "Good morning respected faculty and classmates. We are students of **Section CJ**, Department of **Computer Science and Engineering (Data Science)** at **B.M.S. College of Engineering**. My name is **Chirag .M**, and along with my teammates **Himanshu** and **Gagana m**, under the guidance of **Prof. Preranna, Assistant Professor**, we are presenting our Python AAT project: **Cryptocurrency Price Change Calculator (`cryptoDashboard`)**.
 >
 > **[Slide 2 — Introduction, Problem Statement & Objectives]**  
 > Let us begin with what our project does and why we built it. **`cryptoDashboard`** is a lightweight Python 3.14 command-line calculator that compares a coin's current USD price against its **January 1, 2026** baseline price.  
@@ -37,7 +37,7 @@ To move sequentially from **Slide 1 to Slide 10** without flipping slides backwa
 ### Speaker Script
 
 > **[Slide 4 — Python Concepts Used]**  
-> "Thank you, **CHIRAG .M**. I will walk through the Python concepts and logic implemented in `main.py`, which runs purely on **Python 3.14** without external packages.  
+> "Thank you, **Chirag .M**. I will walk through the Python concepts and logic implemented in `main.py`, which runs purely on **Python 3.14** without external packages.  
 > This slide highlights only the concepts actually used in our code:  
 > - **Variables and Primitive Types** (`str`, `int`, and `float`) store ticker names, menu selection index, and decimal USD prices.  
 > - A **Dictionary (`dict`)** named `crypto_prices_jan_2026_usd` maps each ticker key to its baseline USD float, and `.keys()` fetches all tickers.  
@@ -88,7 +88,7 @@ To move sequentially from **Slide 1 to Slide 10** without flipping slides backwa
 
 | Order | Team Member | Role & Experience Level | Slides Covered | Spoken Words | Time Slot | Duration |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
-| 1 | **CHIRAG .M** (`1BM26CD089`) | Non-Technical Overview (Low Coding Exp.) | Slides 1–3 | ~290 | `0:00 – 2:10` | ~2m 10s |
+| 1 | **Chirag .M** (`1BM26CD089`) | Non-Technical Overview (Low Coding Exp.) | Slides 1–3 | ~290 | `0:00 – 2:10` | ~2m 10s |
 | 2 | **Gagana m** (`1BM26CD165`) | Technical Walkthrough (More Coding Exp.) | Slides 4–6 | ~305 | `2:10 – 4:25` | ~2m 15s |
 | 3 | **Himanshu** (`1BM26CD119`) | Demo, Screenshots & Wrap-Up (Low Coding Exp.) | Slides 7–10 | ~265 + Demo | `4:25 – 6:45` | ~2m 20s |
 | **Total** | **All 3 Members** | **Full Team Participation** | **10 Slides** | **~860 + Live Demo** | **`0:00 – 6:45`** | **~6m 45s** |
