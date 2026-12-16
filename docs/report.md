@@ -67,7 +67,7 @@ The work presented in this report is carried out under my guidance and supervisi
 <br>
 
 **Signature of the Faculty in Charge**  
-*[Faculty Name]*  
+Preranna  
 Department of CSE (Data Science)  
 B.M.S. College of Engineering, Bengaluru
 

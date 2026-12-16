@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<indexing>
+ <object alt="" name="Image10" object_type="graphic"/>
+ <object alt="" name="Image11" object_type="graphic"/>
+ <paragraph index="12" node_type="writer">Page  of 10</paragraph>
+ <object alt="" name="Image12" object_type="graphic"/>
+ <object alt="" name="Image13" object_type="graphic"/>
+ <paragraph index="27" node_type="writer">Page  of 10</paragraph>
+ <paragraph index="39" node_type="writer">VISVESVARAYA TECHNOLOGICAL UNIVERSITY</paragraph>
+ <paragraph index="40" node_type="writer">&quot;Jnana Sangama&quot;, Belagavi -590018, Karnataka.</paragraph>
+ <paragraph index="41" node_type="writer">Python Programming (IPP) AAT</paragraph>
+ <paragraph index="42" node_type="writer">Report</paragraph>
+ <paragraph index="43" node_type="writer">On</paragraph>
+ <paragraph index="44" node_type="writer">“Cryptocurrency Price Change Calculator (cryptoDashboard)”</paragraph>
+ <paragraph index="45" node_type="writer">Submitted by</paragraph>
+ <paragraph index="46" node_type="writer">CHIRAG .M (1BM26CD089)</paragraph>
+ <paragraph index="47" node_type="writer">Himanshu (1BM26CD119)</paragraph>
+ <paragraph index="48" node_type="writer">Gagana m (1BM26CD165)</paragraph>
+ <paragraph index="49" node_type="writer">Under the Guidance of</paragraph>
+ <paragraph index="50" node_type="writer">Preranna</paragraph>
+ <paragraph index="51" node_type="writer">ASSISTANT PROFESSOR</paragraph>
+ <paragraph index="52" node_type="writer">in partial fulfillment for the award of the degree of</paragraph>
+ <paragraph index="53" node_type="writer">BACHELOR OF ENGINEERING</paragraph>
+ <paragraph index="54" node_type="writer">in</paragraph>
+ <paragraph index="55" node_type="writer">COMPUTER SCIENCE AND ENGINEERING</paragraph>
+ <paragraph index="56" node_type="writer">(DATA SCIENCE)</paragraph>
+ <paragraph index="58" node_type="writer">B.M.S. COLLEGE OF ENGINEERING</paragraph>
+ <paragraph index="59" node_type="writer">(Autonomous Institution under VTU)</paragraph>
+ <paragraph index="60" node_type="writer">BENGALURU-560019</paragraph>
+ <paragraph index="61" node_type="writer">December 2026</paragraph>
+ <paragraph index="62" node_type="writer">B. M. S. College of Engineering,</paragraph>
+ <paragraph index="63" node_type="writer">Bull Temple Road, Bengaluru 560019</paragraph>
+ <paragraph index="64" node_type="writer">(Affiliated To Visvesvaraya Technological University, Belagavi)</paragraph>
+ <paragraph index="65" node_type="writer">Department of Computer Science and Engineering (Data Science)</paragraph>
+ <paragraph index="67" node_type="writer">CERTIFICATE</paragraph>
+ <paragraph index="68" node_type="writer">This is to certify that the project work entitled “Cryptocurrency Price Change Calculator (cryptoDashboard)” carried out by CHIRAG .M (1BM26CD089), Himanshu (1BM26CD119), and Gagana m (1BM26CD165) are bonafide students of B. M. S. College of Engineering. It is in partial fulfillment for the award of Bachelor of Engineering in Computer Science and Engineering (Data Science) of the Visvesvaraya Technological University, Belagavi during the year 2026–27.</paragraph>
+ <paragraph index="69" node_type="writer">The project report has been approved as it satisfies the academic requirements in respect of AAT Project in Introduction to Python Programming (IPP) work prescribed for the said degree.</paragraph>
+ <object index="70" name="Table1" object_type="table"/>
+ <paragraph index="72" node_type="writer" parent_index="70">Signature of the Guide</paragraph>
+ <paragraph index="73" node_type="writer" parent_index="70">Preranna</paragraph>
+ <paragraph index="74" node_type="writer" parent_index="70">Assistant Professor</paragraph>
+ <paragraph index="75" node_type="writer" parent_index="70">Dept. of CSE (DS)</paragraph>
+ <paragraph index="76" node_type="writer" parent_index="70">BMSCE, Bengaluru</paragraph>
+ <paragraph index="79" node_type="writer" parent_index="70">Signature of the HOD</paragraph>
+ <paragraph index="80" node_type="writer" parent_index="70">Professor &amp; Head</paragraph>
+ <paragraph index="81" node_type="writer" parent_index="70">Dept. of CSE (DS)</paragraph>
+ <paragraph index="82" node_type="writer" parent_index="70">BMSCE, Bengaluru</paragraph>
+ <object index="85" name="TextSection" object_type="section"/>
+ <paragraph index="86" node_type="writer" parent_index="85">B.M.S. COLLEGE OF ENGINEERING</paragraph>
+ <paragraph index="87" node_type="writer" parent_index="85">DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING</paragraph>
+ <paragraph index="88" node_type="writer" parent_index="85">(DATA SCIENCE)</paragraph>
+ <paragraph index="90" node_type="writer" parent_index="85">DECLARATION</paragraph>
+ <paragraph index="91" node_type="writer" parent_index="85">We, CHIRAG .M (1BM26CD089), Himanshu (1BM26CD119) &amp; Gagana m (1BM26CD165) students of 1st Semester, B.E, Department of Computer Science and Engineering (Data Science), BMS College of Engineering, Bengaluru, hereby declare that, this Python Programming (IPP) project entitled “Cryptocurrency Price Change Calculator (cryptoDashboard)” has been carried out by us under the guidance of Preranna, Assistant Professor, Department of CSE (DS), B.M.S. College of Engineering, Bengaluru during the academic year 2026–27. We also declare to the best of our knowledge and belief that the development reported here is not from part of any other report by any other students.</paragraph>
+ <object index="92" name="Table2" object_type="table"/>
+ <paragraph index="97" node_type="writer" parent_index="92">Signature</paragraph>
+ <paragraph index="100" node_type="writer" parent_index="92">CHIRAG .M (1BM26CD089)</paragraph>
+ <paragraph index="103" node_type="writer" parent_index="92">_______________________</paragraph>
+ <paragraph index="106" node_type="writer" parent_index="92">Himanshu (1BM26CD119)</paragraph>
+ <paragraph index="109" node_type="writer" parent_index="92">_______________________</paragraph>
+ <paragraph index="112" node_type="writer" parent_index="92">Gagana m (1BM26CD165)</paragraph>
+ <paragraph index="115" node_type="writer" parent_index="92">_______________________</paragraph>
+ <paragraph index="118" node_type="writer" parent_index="85">1. INTRODUCTION</paragraph>
+ <paragraph index="119" node_type="writer" parent_index="85">Cryptocurrency markets operate continuously across global exchanges, resulting in rapid price fluctuations. Investors, analysts, and students frequently benchmark an asset's current market valuation against a fixed historical reference date to quantify absolute gains or losses and percentage performance.</paragraph>
+ <paragraph index="120" node_type="writer" parent_index="85">cryptoDashboard is a lightweight, interactive Python CLI application designed to compute both the absolute dollar price change (USD) and percentage change of eight major cryptocurrencies relative to their January 1, 2026 baseline prices.</paragraph>
+ <paragraph index="121" node_type="writer" parent_index="85">Problem Statement &amp; Motivation</paragraph>
+ <paragraph index="122" node_type="writer" parent_index="85">Full-featured financial portals typically require internet connectivity, API keys, or heavy third-party software stacks. For quick offline reference calculations and foundational Python instruction, a self-contained CLI utility offers immediate responsiveness, transparent logic, and zero external dependencies.</paragraph>
+ <paragraph index="123" node_type="writer" parent_index="85">Objectives</paragraph>
+ <paragraph index="124" node_type="writer" parent_index="85">• Store verified Jan 1, 2026 USD baseline prices for 8 major coins in a Python dictionary.</paragraph>
+ <paragraph index="125" node_type="writer" parent_index="85">• Generate a numbered selection menu dynamically via enumerate() without manual ticker entry.</paragraph>
+ <paragraph index="126" node_type="writer" parent_index="85">• Accept float current prices in USD to preserve precision for high-value and sub-dollar coins.</paragraph>
+ <paragraph index="127" node_type="writer" parent_index="85">• Compute and display dollar difference and percentage change formatted to 2 decimals.</paragraph>
+ <paragraph index="128" node_type="writer" parent_index="85">Supported Cryptocurrencies &amp; Baseline Dataset</paragraph>
+ <object index="129" name="Table3" object_type="table"/>
+ <paragraph index="131" node_type="writer" parent_index="129">Sl. No.</paragraph>
+ <paragraph index="134" node_type="writer" parent_index="129">Ticker</paragraph>
+ <paragraph index="137" node_type="writer" parent_index="129">Cryptocurrency</paragraph>
+ <paragraph index="140" node_type="writer" parent_index="129">Jan 1, 2026 Baseline (USD)</paragraph>
+ <paragraph index="143" node_type="writer" parent_index="129">1</paragraph>
+ <paragraph index="146" node_type="writer" parent_index="129">BTC</paragraph>
+ <paragraph index="149" node_type="writer" parent_index="129">Bitcoin</paragraph>
+ <paragraph index="152" node_type="writer" parent_index="129">$87,412.91</paragraph>
+ <paragraph index="155" node_type="writer" parent_index="129">2</paragraph>
+ <paragraph index="158" node_type="writer" parent_index="129">ETH</paragraph>
+ <paragraph index="161" node_type="writer" parent_index="129">Ethereum</paragraph>
+ <paragraph index="164" node_type="writer" parent_index="129">$2,967.07</paragraph>
+ <paragraph index="167" node_type="writer" parent_index="129">3</paragraph>
+ <paragraph index="170" node_type="writer" parent_index="129">BNB</paragraph>
+ <paragraph index="173" node_type="writer" parent_index="129">Binance Coin</paragraph>
+ <paragraph index="176" node_type="writer" parent_index="129">$861.53</paragraph>
+ <paragraph index="179" node_type="writer" parent_index="129">4</paragraph>
+ <paragraph index="182" node_type="writer" parent_index="129">SOL</paragraph>
+ <paragraph index="185" node_type="writer" parent_index="129">Solana</paragraph>
+ <paragraph index="188" node_type="writer" parent_index="129">$124.48</paragraph>
+ <paragraph index="191" node_type="writer" parent_index="129">5</paragraph>
+ <paragraph index="194" node_type="writer" parent_index="129">LTC</paragraph>
+ <paragraph index="197" node_type="writer" parent_index="129">Litecoin</paragraph>
+ <paragraph index="200" node_type="writer" parent_index="129">$76.77</paragraph>
+ <paragraph index="203" node_type="writer" parent_index="129">6</paragraph>
+ <paragraph index="206" node_type="writer" parent_index="129">XRP</paragraph>
+ <paragraph index="209" node_type="writer" parent_index="129">Ripple</paragraph>
+ <paragraph index="212" node_type="writer" parent_index="129">$1.84</paragraph>
+ <paragraph index="215" node_type="writer" parent_index="129">7</paragraph>
+ <paragraph index="218" node_type="writer" parent_index="129">ADA</paragraph>
+ <paragraph index="221" node_type="writer" parent_index="129">Cardano</paragraph>
+ <paragraph index="224" node_type="writer" parent_index="129">$0.3312</paragraph>
+ <paragraph index="227" node_type="writer" parent_index="129">8</paragraph>
+ <paragraph index="230" node_type="writer" parent_index="129">DOGE</paragraph>
+ <paragraph index="233" node_type="writer" parent_index="129">Dogecoin</paragraph>
+ <paragraph index="236" node_type="writer" parent_index="129">$0.1172</paragraph>
+ <paragraph index="239" node_type="writer" parent_index="85">2. HARDWARE AND SOFTWARE REQUIREMENT</paragraph>
+ <paragraph index="240" node_type="writer" parent_index="85">Because cryptoDashboard is implemented as a pure-Python CLI script with no external dependencies, it imposes minimal hardware and software overhead and runs smoothly on standard desktops, laptops, and virtual environments.</paragraph>
+ <paragraph index="241" node_type="writer" parent_index="85">Hardware Requirements</paragraph>
+ <object index="242" name="Table4" object_type="table"/>
+ <paragraph index="244" node_type="writer" parent_index="242">Component</paragraph>
+ <paragraph index="247" node_type="writer" parent_index="242">Minimum Requirement</paragraph>
+ <paragraph index="250" node_type="writer" parent_index="242">Recommended</paragraph>
+ <paragraph index="253" node_type="writer" parent_index="242">Purpose / Remarks</paragraph>
+ <paragraph index="256" node_type="writer" parent_index="242">Processor</paragraph>
+ <paragraph index="259" node_type="writer" parent_index="242">x86_64 or ARM64 (1.0 GHz+)</paragraph>
+ <paragraph index="262" node_type="writer" parent_index="242">Intel Core i3 / AMD Ryzen 3+</paragraph>
+ <paragraph index="265" node_type="writer" parent_index="242">Executes Python interpreter</paragraph>
+ <paragraph index="268" node_type="writer" parent_index="242">Memory (RAM)</paragraph>
+ <paragraph index="271" node_type="writer" parent_index="242">2 GB</paragraph>
+ <paragraph index="274" node_type="writer" parent_index="242">4 GB or higher</paragraph>
+ <paragraph index="277" node_type="writer" parent_index="242">OS and terminal runtime</paragraph>
+ <paragraph index="280" node_type="writer" parent_index="242">Storage</paragraph>
+ <paragraph index="283" node_type="writer" parent_index="242">50 MB free disk space</paragraph>
+ <paragraph index="286" node_type="writer" parent_index="242">100 MB+ SSD</paragraph>
+ <paragraph index="289" node_type="writer" parent_index="242">Python runtime and source files</paragraph>
+ <paragraph index="292" node_type="writer" parent_index="242">Input / Output</paragraph>
+ <paragraph index="295" node_type="writer" parent_index="242">Standard Keyboard &amp; Display</paragraph>
+ <paragraph index="298" node_type="writer" parent_index="242">Terminal / Console Emulator</paragraph>
+ <paragraph index="301" node_type="writer" parent_index="242">Interactive CLI input and output</paragraph>
+ <paragraph index="305" node_type="writer" parent_index="85">Software Requirements</paragraph>
+ <object index="306" name="Table5" object_type="table"/>
+ <paragraph index="308" node_type="writer" parent_index="306">Category</paragraph>
+ <paragraph index="311" node_type="writer" parent_index="306">Specification</paragraph>
+ <paragraph index="314" node_type="writer" parent_index="306">Version / Details</paragraph>
+ <paragraph index="317" node_type="writer" parent_index="306">Role in Project</paragraph>
+ <paragraph index="320" node_type="writer" parent_index="306">Operating System</paragraph>
+ <paragraph index="323" node_type="writer" parent_index="306">Windows, Linux, or macOS</paragraph>
+ <paragraph index="326" node_type="writer" parent_index="306">Windows 10/11, Ubuntu, macOS</paragraph>
+ <paragraph index="329" node_type="writer" parent_index="306">Cross-platform execution</paragraph>
+ <paragraph index="332" node_type="writer" parent_index="306">Language Runtime</paragraph>
+ <paragraph index="335" node_type="writer" parent_index="306">Python</paragraph>
+ <paragraph index="338" node_type="writer" parent_index="306">Python 3.14 (or 3.10+)</paragraph>
+ <paragraph index="341" node_type="writer" parent_index="306">Runs main.py script</paragraph>
+ <paragraph index="344" node_type="writer" parent_index="306">Dependencies</paragraph>
+ <paragraph index="347" node_type="writer" parent_index="306">None (Standard Library)</paragraph>
+ <paragraph index="350" node_type="writer" parent_index="306">Built-in dict, list, f-strings</paragraph>
+ <paragraph index="353" node_type="writer" parent_index="306">Zero third-party installs</paragraph>
+ <paragraph index="356" node_type="writer" parent_index="306">Package / Env Tool</paragraph>
+ <paragraph index="359" node_type="writer" parent_index="306">uv / Standard Python CLI</paragraph>
+ <paragraph index="362" node_type="writer" parent_index="306">uv.lock &amp; pyproject.toml</paragraph>
+ <paragraph index="365" node_type="writer" parent_index="306">Optional project management</paragraph>
+ <paragraph index="368" node_type="writer" parent_index="306">IDE / Editor</paragraph>
+ <paragraph index="371" node_type="writer" parent_index="306">VS Code, PyCharm, or Nano</paragraph>
+ <paragraph index="374" node_type="writer" parent_index="306">Any text editor + terminal</paragraph>
+ <paragraph index="377" node_type="writer" parent_index="306">Code editing and testing</paragraph>
+ <paragraph index="381" node_type="writer" parent_index="85">Execution &amp; Portability Notes</paragraph>
+ <paragraph index="382" node_type="writer" parent_index="85">• Zero-Dependency Architecture: Uses only built-in functions (list(), enumerate(), int(), float(), input(), print()) with zero pip installs.</paragraph>
+ <paragraph index="383" node_type="writer" parent_index="85">• Cross-Platform Support: Standard I/O behaves identically across Windows, Linux, and macOS terminals with &lt;15 MB RAM.</paragraph>
+ <paragraph index="384" node_type="writer" parent_index="85">3. IMPLEMENTATION</paragraph>
+ <paragraph index="385" node_type="writer" parent_index="85">The application is implemented in a single modular Python script (main.py) structured into four sequential execution stages for clarity, maintainability, and constant-time baseline lookup.</paragraph>
+ <paragraph index="386" node_type="writer" parent_index="85">Four-Stage Execution Pipeline</paragraph>
+ <paragraph index="387" node_type="writer" parent_index="85">• Baseline Storage (dict): crypto_prices_jan_2026_usd maps each ticker (str) to its Jan 1, 2026 USD price (float).</paragraph>
+ <paragraph index="388" node_type="writer" parent_index="85">• Dynamic Menu (list &amp; enumerate): Keys are extracted into crypto_symbols and formatted via enumerate() into 0: BTC .. 7: DOGE.</paragraph>
+ <paragraph index="389" node_type="writer" parent_index="85">• Input &amp; Lookup: selected_index (int) resolves selected_symbol and fetches baseline_price_usd in O(1) time; current_price_usd is read as float.</paragraph>
+ <paragraph index="390" node_type="writer" parent_index="85">• Calculation &amp; Output: Computes dollar and percentage change and displays both formatted to two decimal places (:.2f).</paragraph>
+ <paragraph index="392" node_type="writer" parent_index="85">Data Structures &amp; Complexity</paragraph>
+ <object index="393" name="Table6" object_type="table"/>
+ <paragraph index="395" node_type="writer" parent_index="393">Identifier</paragraph>
+ <paragraph index="398" node_type="writer" parent_index="393">Type</paragraph>
+ <paragraph index="401" node_type="writer" parent_index="393">Complexity</paragraph>
+ <paragraph index="404" node_type="writer" parent_index="393">Purpose in Application</paragraph>
+ <paragraph index="407" node_type="writer" parent_index="393">crypto_prices_jan_2026_usd</paragraph>
+ <paragraph index="410" node_type="writer" parent_index="393">dict[str, float]</paragraph>
+ <paragraph index="413" node_type="writer" parent_index="393">O(1) lookup</paragraph>
+ <paragraph index="416" node_type="writer" parent_index="393">Stores Jan 1, 2026 baseline prices</paragraph>
+ <paragraph index="419" node_type="writer" parent_index="393">crypto_symbols</paragraph>
+ <paragraph index="422" node_type="writer" parent_index="393">list[str]</paragraph>
+ <paragraph index="425" node_type="writer" parent_index="393">O(1) index</paragraph>
+ <paragraph index="428" node_type="writer" parent_index="393">Enables numeric menu selection</paragraph>
+ <paragraph index="431" node_type="writer" parent_index="393">menu_text</paragraph>
+ <paragraph index="434" node_type="writer" parent_index="393">str</paragraph>
+ <paragraph index="437" node_type="writer" parent_index="393">O(N) build</paragraph>
+ <paragraph index="440" node_type="writer" parent_index="393">Holds formatted multi-line menu</paragraph>
+ <paragraph index="443" node_type="writer" parent_index="393">current_price_usd</paragraph>
+ <paragraph index="446" node_type="writer" parent_index="393">float</paragraph>
+ <paragraph index="449" node_type="writer" parent_index="393">O(1) space</paragraph>
+ <paragraph index="452" node_type="writer" parent_index="393">Supports sub-dollar decimal inputs</paragraph>
+ <paragraph index="456" node_type="writer" parent_index="85">Mathematical Formulation</paragraph>
+ <paragraph index="457" node_type="writer" parent_index="85">Dollar Change:   ΔP = P_current − P_baseline</paragraph>
+ <paragraph index="458" node_type="writer" parent_index="85">Percentage Change:   %ΔP = (ΔP / P_baseline) × 100</paragraph>
+ <paragraph index="459" node_type="writer" parent_index="85">Program Flowchart</paragraph>
+ <paragraph index="461" node_type="writer" parent_index="85">Figure 1: Control-flow diagram of the Cryptocurrency Price Change Calculator (main.py).</paragraph>
+ <paragraph index="462" node_type="writer" parent_index="85">4. SOURCE CODE</paragraph>
+ <paragraph index="463" node_type="writer" parent_index="85">The complete Python source code for main.py (32 lines) is listed below:</paragraph>
+ <object index="464" name="Table7" object_type="table"/>
+ <paragraph index="466" node_type="writer" parent_index="464"># Baseline cryptocurrency prices in USD on January 1, 2026</paragraph>
+ <paragraph index="467" node_type="writer" parent_index="464">crypto_prices_jan_2026_usd = {</paragraph>
+ <paragraph index="468" node_type="writer" parent_index="464">    &quot;BTC&quot;: 87412.91, &quot;ETH&quot;: 2967.07, &quot;BNB&quot;: 861.53, &quot;SOL&quot;: 124.48,</paragraph>
+ <paragraph index="469" node_type="writer" parent_index="464">    &quot;LTC&quot;: 76.77,    &quot;XRP&quot;: 1.84,    &quot;ADA&quot;: 0.3312, &quot;DOGE&quot;: 0.1172,</paragraph>
+ <paragraph index="470" node_type="writer" parent_index="464">}</paragraph>
+ <paragraph index="471" node_type="writer" parent_index="464"># Build the numbered menu of available cryptocurrencies</paragraph>
+ <paragraph index="472" node_type="writer" parent_index="464">crypto_symbols = list(crypto_prices_jan_2026_usd.keys())</paragraph>
+ <paragraph index="473" node_type="writer" parent_index="464">menu_text = &quot;&quot;</paragraph>
+ <paragraph index="474" node_type="writer" parent_index="464">for index, symbol in enumerate(crypto_symbols):</paragraph>
+ <paragraph index="475" node_type="writer" parent_index="464">    menu_text += f&quot;{index}: {symbol}\n&quot;</paragraph>
+ <paragraph index="476" node_type="writer" parent_index="464"># Get the user's currency selection and look up its baseline price</paragraph>
+ <paragraph index="477" node_type="writer" parent_index="464">selected_index = int(input(f&quot;Select cryptocurrency by number:\n{menu_text}&quot;))</paragraph>
+ <paragraph index="478" node_type="writer" parent_index="464">selected_symbol = crypto_symbols[selected_index]</paragraph>
+ <paragraph index="479" node_type="writer" parent_index="464">baseline_price_usd = crypto_prices_jan_2026_usd[selected_symbol]</paragraph>
+ <paragraph index="480" node_type="writer" parent_index="464"># Get the current price as a float so decimal values (e.g. ADA, DOGE) work</paragraph>
+ <paragraph index="481" node_type="writer" parent_index="464">current_price_usd = float(input(f&quot;Enter current value of {selected_symbol} in USD: &quot;))</paragraph>
+ <paragraph index="482" node_type="writer" parent_index="464"># Calculate the dollar and percentage change since Jan 1, 2026</paragraph>
+ <paragraph index="483" node_type="writer" parent_index="464">price_increase_usd = current_price_usd - baseline_price_usd</paragraph>
+ <paragraph index="484" node_type="writer" parent_index="464">percentage_increase = (price_increase_usd / baseline_price_usd) * 100</paragraph>
+ <paragraph index="485" node_type="writer" parent_index="464">print(f&quot;Increase is: ${price_increase_usd:.2f}&quot;)</paragraph>
+ <paragraph index="486" node_type="writer" parent_index="464">print(f&quot;Percentage increase: {percentage_increase:.2f}%&quot;)</paragraph>
+ <paragraph index="491" node_type="writer" parent_index="85">Code Walkthrough &amp; Module Breakdown</paragraph>
+ <object index="492" name="Table8" object_type="table"/>
+ <paragraph index="494" node_type="writer" parent_index="492">Lines</paragraph>
+ <paragraph index="497" node_type="writer" parent_index="492">Section</paragraph>
+ <paragraph index="500" node_type="writer" parent_index="492">Key Constructs</paragraph>
+ <paragraph index="503" node_type="writer" parent_index="492">Functional Description</paragraph>
+ <paragraph index="506" node_type="writer" parent_index="492">1–11</paragraph>
+ <paragraph index="509" node_type="writer" parent_index="492">Baseline Dataset</paragraph>
+ <paragraph index="512" node_type="writer" parent_index="492">dict literal</paragraph>
+ <paragraph index="515" node_type="writer" parent_index="492">Maps 8 ticker symbols to Jan 1, 2026 USD prices.</paragraph>
+ <paragraph index="518" node_type="writer" parent_index="492">13–17</paragraph>
+ <paragraph index="521" node_type="writer" parent_index="492">Menu Builder</paragraph>
+ <paragraph index="524" node_type="writer" parent_index="492">list(), enumerate()</paragraph>
+ <paragraph index="527" node_type="writer" parent_index="492">Builds numbered prompt string dynamically.</paragraph>
+ <paragraph index="530" node_type="writer" parent_index="492">19–22</paragraph>
+ <paragraph index="533" node_type="writer" parent_index="492">Asset Lookup</paragraph>
+ <paragraph index="536" node_type="writer" parent_index="492">int(input()), indexing</paragraph>
+ <paragraph index="539" node_type="writer" parent_index="492">Maps menu number to symbol and baseline price.</paragraph>
+ <paragraph index="542" node_type="writer" parent_index="492">24–25</paragraph>
+ <paragraph index="545" node_type="writer" parent_index="492">Price Input</paragraph>
+ <paragraph index="548" node_type="writer" parent_index="492">float(input())</paragraph>
+ <paragraph index="551" node_type="writer" parent_index="492">Reads current USD price with decimal precision.</paragraph>
+ <paragraph index="554" node_type="writer" parent_index="492">27–32</paragraph>
+ <paragraph index="557" node_type="writer" parent_index="492">Compute &amp; Print</paragraph>
+ <paragraph index="560" node_type="writer" parent_index="492">Arithmetic, f&quot;{val:.2f}&quot;</paragraph>
+ <paragraph index="563" node_type="writer" parent_index="492">Calculates and prints $ and % change.</paragraph>
+ <paragraph index="566" node_type="writer" parent_index="85">5. RESULTS</paragraph>
+ <paragraph index="567" node_type="writer" parent_index="85">Executing python main.py in the terminal displays the numbered cryptocurrency menu, accepts the user's index selection and current USD valuation, and prints both the dollar change and percentage change.</paragraph>
+ <paragraph index="568" node_type="writer" parent_index="85">Sample Execution 1: Price Appreciation (Bitcoin – BTC)</paragraph>
+ <object index="569" name="Table9" object_type="table"/>
+ <paragraph index="571" node_type="writer" parent_index="569">Select cryptocurrency by number:</paragraph>
+ <paragraph index="572" node_type="writer" parent_index="569">0: BTC   1: ETH   2: BNB   3: SOL   4: LTC   5: XRP   6: ADA   7: DOGE</paragraph>
+ <paragraph index="573" node_type="writer" parent_index="569">0</paragraph>
+ <paragraph index="574" node_type="writer" parent_index="569">Enter current value of BTC in USD: 90000.50</paragraph>
+ <paragraph index="575" node_type="writer" parent_index="569">Increase is: $2587.59  |  Percentage increase: 2.96%</paragraph>
+ <paragraph index="578" node_type="writer" parent_index="85">Sample Execution 2: Price Depreciation (Dogecoin – DOGE)</paragraph>
+ <object index="579" name="Table10" object_type="table"/>
+ <paragraph index="581" node_type="writer" parent_index="579">Select cryptocurrency by number: ... 7</paragraph>
+ <paragraph index="582" node_type="writer" parent_index="579">Enter current value of DOGE in USD: 0.0950</paragraph>
+ <paragraph index="583" node_type="writer" parent_index="579">Increase is: $-0.02    |  Percentage increase: -18.94%</paragraph>
+ <paragraph index="588" node_type="writer" parent_index="85">Verification &amp; Test Cases Summary</paragraph>
+ <object index="589" name="Table11" object_type="table"/>
+ <paragraph index="591" node_type="writer" parent_index="589">Coin</paragraph>
+ <paragraph index="594" node_type="writer" parent_index="589">Baseline (USD)</paragraph>
+ <paragraph index="597" node_type="writer" parent_index="589">Current (USD)</paragraph>
+ <paragraph index="600" node_type="writer" parent_index="589">Dollar Change</paragraph>
+ <paragraph index="603" node_type="writer" parent_index="589">% Change</paragraph>
+ <paragraph index="606" node_type="writer" parent_index="589">Status</paragraph>
+ <paragraph index="609" node_type="writer" parent_index="589">BTC</paragraph>
+ <paragraph index="612" node_type="writer" parent_index="589">$87,412.91</paragraph>
+ <paragraph index="615" node_type="writer" parent_index="589">$90,000.50</paragraph>
+ <paragraph index="618" node_type="writer" parent_index="589">$2,587.59</paragraph>
+ <paragraph index="621" node_type="writer" parent_index="589">+2.96%</paragraph>
+ <paragraph index="624" node_type="writer" parent_index="589">Gain (Pass)</paragraph>
+ <paragraph index="627" node_type="writer" parent_index="589">ETH</paragraph>
+ <paragraph index="630" node_type="writer" parent_index="589">$2,967.07</paragraph>
+ <paragraph index="633" node_type="writer" parent_index="589">$3,250.00</paragraph>
+ <paragraph index="636" node_type="writer" parent_index="589">$282.93</paragraph>
+ <paragraph index="639" node_type="writer" parent_index="589">+9.54%</paragraph>
+ <paragraph index="642" node_type="writer" parent_index="589">Gain (Pass)</paragraph>
+ <paragraph index="645" node_type="writer" parent_index="589">SOL</paragraph>
+ <paragraph index="648" node_type="writer" parent_index="589">$124.48</paragraph>
+ <paragraph index="651" node_type="writer" parent_index="589">$110.00</paragraph>
+ <paragraph index="654" node_type="writer" parent_index="589">$-14.48</paragraph>
+ <paragraph index="657" node_type="writer" parent_index="589">-11.63%</paragraph>
+ <paragraph index="660" node_type="writer" parent_index="589">Loss (Pass)</paragraph>
+ <paragraph index="663" node_type="writer" parent_index="589">ADA</paragraph>
+ <paragraph index="666" node_type="writer" parent_index="589">$0.3312</paragraph>
+ <paragraph index="669" node_type="writer" parent_index="589">$0.4000</paragraph>
+ <paragraph index="672" node_type="writer" parent_index="589">$0.07</paragraph>
+ <paragraph index="675" node_type="writer" parent_index="589">+20.77%</paragraph>
+ <paragraph index="678" node_type="writer" parent_index="589">Gain (Pass)</paragraph>
+ <paragraph index="681" node_type="writer" parent_index="589">DOGE</paragraph>
+ <paragraph index="684" node_type="writer" parent_index="589">$0.1172</paragraph>
+ <paragraph index="687" node_type="writer" parent_index="589">$0.0950</paragraph>
+ <paragraph index="690" node_type="writer" parent_index="589">$-0.02</paragraph>
+ <paragraph index="693" node_type="writer" parent_index="589">-18.94%</paragraph>
+ <paragraph index="696" node_type="writer" parent_index="589">Loss (Pass)</paragraph>
+ <paragraph index="699" node_type="writer" parent_index="85">6. CONCLUSION</paragraph>
+ <paragraph index="700" node_type="writer" parent_index="85">The Cryptocurrency Price Change Calculator (cryptoDashboard) demonstrates how core Python constructs—dictionaries, lists, enumerate() loops, int/float casting, arithmetic expressions, and f-string formatting—combine into a practical, user-friendly financial CLI utility.</paragraph>
+ <paragraph index="701" node_type="writer" parent_index="85">Separating the baseline dataset from the menu logic keeps the program extensible: adding a new coin requires a single dictionary entry and automatically updates the menu.</paragraph>
+ <paragraph index="702" node_type="writer" parent_index="85">Key Learning Outcomes &amp; Future Scope</paragraph>
+ <paragraph index="703" node_type="writer" parent_index="85">• Structured Data &amp; Dynamic CLI: O(1) dict lookup with index-based selection reduces input errors.</paragraph>
+ <paragraph index="704" node_type="writer" parent_index="85">• Numerical Precision &amp; Future Scope: Handles sub-dollar floats cleanly; future updates add live REST APIs, try/except validation, multi-fiat (INR/EUR), and portfolio charts.</paragraph>
+ <paragraph index="707" node_type="writer" parent_index="85">7. REFERENCES</paragraph>
+ <paragraph index="708" node_type="writer" parent_index="85">1. Python Software Foundation, Python 3.14 Documentation, https://docs.python.org/3/</paragraph>
+ <paragraph index="709" node_type="writer" parent_index="85">2. Python Software Foundation, Built-in Types (dict, list), https://docs.python.org/3/library/stdtypes.html</paragraph>
+ <paragraph index="710" node_type="writer" parent_index="85">3. G. van Rossum et al., PEP 8 – Style Guide for Python Code, https://peps.python.org/pep-0008/</paragraph>
+ <paragraph index="711" node_type="writer" parent_index="85">4. BMSCE, Introduction to Python Programming (IPP) Materials, Dept. of CSE (DS), 2026–2027.</paragraph>
+ <paragraph index="712" node_type="writer" parent_index="85">5. CoinMarketCap &amp; CoinGecko, Historical Crypto USD Prices (Jan 1, 2026).</paragraph>
+</indexing>

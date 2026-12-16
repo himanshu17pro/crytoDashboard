@@ -8,7 +8,7 @@
 - **Title:** Cryptocurrency Price Change Calculator (`cryptoDashboard`)
 - **Subtitle:** Python AAT Project — Department of CSE (Data Science)
 - **Institution:** B.M.S. College of Engineering, Bengaluru (Section: CJ)
-- **Under the Guidance of:** Prerana B, Assistant Professor
+- **Under the Guidance of:** Preranna, Assistant Professor
 - **Team Members & USNs:** CHIRAG .M (`1BM26CD089`), Himanshu (`1BM26CD119`), Gagana m (`1BM26CD165`)
 - **Academic Year:** 2026–2027
 

@@ -16,7 +16,7 @@ To move sequentially from **Slide 1 to Slide 10** without flipping slides backwa
 ### Speaker Script
 
 > **[Slide 1 — Title Slide]**  
-> "Good morning respected faculty and classmates. We are students of **Section CJ**, Department of **Computer Science and Engineering (Data Science)** at **B.M.S. College of Engineering**. My name is **CHIRAG .M**, and along with my teammates **Himanshu** and **Gagana m**, under the guidance of **Prerana B, Assistant Professor**, we are presenting our Python AAT project: **Cryptocurrency Price Change Calculator (`cryptoDashboard`)**.
+> "Good morning respected faculty and classmates. We are students of **Section CJ**, Department of **Computer Science and Engineering (Data Science)** at **B.M.S. College of Engineering**. My name is **CHIRAG .M**, and along with my teammates **Himanshu** and **Gagana m**, under the guidance of **Preranna, Assistant Professor**, we are presenting our Python AAT project: **Cryptocurrency Price Change Calculator (`cryptoDashboard`)**.
 >
 > **[Slide 2 — Introduction, Problem Statement & Objectives]**  
 > Let us begin with what our project does and why we built it. **`cryptoDashboard`** is a lightweight Python 3.14 command-line calculator that compares a coin's current USD price against its **January 1, 2026** baseline price.  
