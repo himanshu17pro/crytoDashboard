@@ -1,80 +1,70 @@
 # Presentation Explanation & Speaker Script (5 Minutes Total)
 
-This guide divides the 5-minute presentation equally among **3 team members** (**~1 minute 40 seconds per person**):
-- **Speaker 1 (Low Coding Experience):** Introduction, Problem Statement, and Supported Coins
-- **Speaker 2 (Low Coding Experience):** User Experience, Sample Demo, Conclusion & Future Scope
-- **Speaker 3 (More Coding Experience):** Technical Walkthrough, Key Bug Fixes, and Code Logic
+This guide aligns with [`CryptoDashboard_Presentation.pptx`](../CryptoDashboard_Presentation.pptx) (**10 slides**) and divides the 5-minute presentation equally among **3 team members** (**~1 minute 40 seconds per person**):
+- **1st Speaker — CHIRAG .M (`1BM26CD089`) (Low Coding Experience):** Slides 1–3 *(Title; Introduction, Problem Statement & Objectives; Features & Supported Coins)*
+- **2nd Speaker — Gagana m (`1BM26CD165`) (More Coding Experience):** Slides 4–6 *(Python Concepts Used; Algorithm & Flowchart; Implementation Code Walkthrough)*
+- **3rd Speaker — Himanshu (`1BM26CD119`) (Low Coding Experience):** Slides 7–10 *(Price Gain Examples; Price Drop & Live Demo; Conclusion & Future Scope; References & Thank You)*
 
 ---
 
-## Section 1: Speaker 1 — Introduction & Project Overview
+## Section 1: Speaker 1 — CHIRAG .M (`1BM26CD089`) — Introduction, Objectives & Coin Dataset
 **Time:** `0:00 – 1:40` *(~1 min 40 sec)*  
-**Slides Covered:** Slide 1 (Title), Slide 2 (Problem Statement & Objective), Slide 3 (Supported Cryptocurrencies)  
-**Focus:** Non-technical overview of what the project does and why it is useful.
+**Slides Covered:** Slides 1, 2, 3  
+**Focus:** Non-technical overview of what the project does, its objectives, and supported coins.
 
 ### Speaker Script
 > "Good morning everyone. Today our team is presenting our Python AAT project, **CryptoDashboard — a Cryptocurrency Price Change Calculator**.
 >
 > *(Slide 2)* Let's start with the problem we wanted to solve. Cryptocurrency prices change every single minute. If someone bought or tracked a coin on **January 1, 2026**, and wants to know how much it has grown or dropped today, they usually have to look up the old price, open a calculator, subtract the numbers, and then manually figure out the percentage. That is repetitive and easy to get wrong.
 >
-> Our goal was to build a simple, fast tool where all of that happens automatically in just two steps.
+> Our objective was to build a simple, fast, dependency-free Python tool that stores January 1, 2026 baseline prices, provides a numbered menu, accepts decimal prices, and outputs both dollar and percentage changes in just two steps.
 >
 > *(Slide 3)* Inside our program, we have saved the **January 1, 2026** starting prices in US Dollars for **8 major cryptocurrencies**: Bitcoin (`BTC` at $87,412.91), Ethereum (`ETH`), Binance Coin (`BNB`), Solana (`SOL`), Litecoin (`LTC`), Ripple (`XRP`), Cardano (`ADA`), and Dogecoin (`DOGE`).
 >
-> Whether a coin costs tens of thousands of dollars like Bitcoin, or just a few cents like Dogecoin, our tool can compare its current value against that starting date in seconds. Now, I'll hand it over to **[Speaker 2 Name]** to walk through how a user interacts with the program."
+> Whether a coin costs tens of thousands of dollars like Bitcoin, or just a few cents like Dogecoin, our tool can compare its current value against that starting date in seconds. Now, I'll hand it over to **Gagana m** to explain the Python concepts and code."
 
 ---
 
-## Section 2: Speaker 2 — User Flow, Sample Output & Conclusion
+## Section 2: Speaker 3 — Gagana m (`1BM26CD165`) — Python Concepts, Flowchart & Code Walkthrough
 **Time:** `1:40 – 3:20` *(~1 min 40 sec)*  
-**Slides Covered:** Slide 4 (How It Works), Slide 6 (Sample Output), Slide 7 (Conclusion & Future Scope)  
-**Focus:** Practical usage, real example, and wrap-up (no deep coding jargon).
+**Slides Covered:** Slides 4, 5, 6 *(with reference to `main.py`)*  
+**Focus:** Data structures, Python built-ins, algorithm flow, type handling, and formulas.
 
 ### Speaker Script
-> "Thank you, **[Speaker 1 Name]**. Now let's look at how someone actually uses our application.
+> "Thanks, **CHIRAG .M**. I'll briefly walk through the technical design of `main.py`.
 >
-> *(Slide 4)* We designed the program to be as beginner-friendly as possible. When you run it, you don't even have to remember or type currency codes like `BTC` or `DOGE`. Instead, the screen shows a simple numbered list from `0` to `7`.
+> *(Slide 4)* The entire project runs on **pure Python 3.14** with zero external dependencies, using core concepts: primitive types (`str`, `int`, `float`), a dictionary, a list, a `for` loop with `enumerate()`, built-in I/O (`input()`, `print()`), arithmetic operators, and f-strings.
 >
-> In **Step 1**, the user just types the number for the coin they want to check—for example, `0` for Bitcoin.  
-> In **Step 2**, the program asks for today's price in US Dollars.  
-> In **Step 3**, it immediately prints out two clear answers: the exact **dollar increase** (or decrease) and the **percentage change**.
+> *(Slide 5)* Our algorithm initializes the 8-coin dictionary, builds the numbered menu, reads the user's integer selection, looks up the ticker and baseline price, reads the current price as a `float`, computes both changes, and prints them to two decimal places.
 >
-> *(Slide 6)* Here is a real example. Suppose a user selects `0` for Bitcoin and enters today's price as **$90,000.50**. Since Bitcoin was **$87,412.91** on January 1, 2026, our program instantly outputs:  
-> - **Increase is: $2,587.59**  
-> - **Percentage increase: 2.96%**
+> *(Slide 6)* Looking at the code, `crypto_prices_jan_2026_usd` maps each ticker string to its USD price. We convert `.keys()` into `crypto_symbols` and loop with `enumerate()` to generate the `0`–`7` menu dynamically. After reading `selected_index` with `int()`, we look up `selected_symbol` from the list first and then fetch `baseline_price_usd` from the dictionary—preventing a `KeyError`. Using `float()` for `current_price_usd` preserves decimals for coins like `ADA` and `DOGE`, and `:.2f` formats both gains and negative drops cleanly.
 >
-> *(Slide 7)* To wrap up the user side: this tool runs cleanly in any terminal without needing any extra downloads or internet setup. In the future, we can expand it to fetch live prices automatically from the internet and support other currencies like Indian Rupees.
->
-> Next, **[Speaker 3 Name]** will explain the Python code behind how all of this works."
+> Next, **Himanshu** will show sample outputs, our live demo, and the conclusion."
 
 ---
 
-## Section 3: Speaker 3 — Technical Implementation & Code Walkthrough
+## Section 3: Speaker 2 — Himanshu (`1BM26CD119`) — Output Examples, Live Demo & Conclusion
 **Time:** `3:20 – 5:00` *(~1 min 40 sec)*  
-**Slides Covered:** Slide 5 (Technical Implementation) *(and quick reference to `main.py`)*  
-**Focus:** Data structures, Python built-ins, type handling, formulas, and key fixes.
+**Slides Covered:** Slides 7, 8, 9, 10  
+**Focus:** Real output examples, live terminal demo, conclusion, future scope, and wrap-up.
 
 ### Speaker Script
-> "Thanks, **[Speaker 2 Name]**. I'll briefly walk through the technical design of `main.py`.
+> "Thank you, **Gagana m**. Now let's look at the program in action.
 >
-> *(Slide 5)* The entire project runs on **pure Python 3.14** with zero external dependencies. At the top of `main.py`, we store our reference data in a Python **dictionary** called `crypto_prices_jan_2026_usd`, mapping each ticker string like `'BTC'` to its floating-point USD price.
+> *(Slide 7)* Here are two gain examples. Selecting `0` for Bitcoin and entering **$90,000.50** outputs **`Increase is: $2587.59`** and **`Percentage increase: 2.96%`**. For a sub-dollar coin like Cardano (`ADA`, index `6`) at **$0.50**, it outputs **`Increase is: $0.17`** and **`Percentage increase: 50.97%`**.
 >
-> To build the menu dynamically without hardcoding numbers, we extract the dictionary keys into a list called `crypto_symbols` and loop through it using **`enumerate()`**. That pairs each index `0` through `7` with its symbol.
+> *(Slide 8)* It also handles price drops accurately: selecting `1` for Ethereum at **$2,500.00** outputs **`Increase is: $-467.07`** and **`Percentage increase: -15.74%`**. *(Brief live run of `python main.py` in the terminal.)*
 >
-> When the user enters `selected_index`, we convert it with `int()` and look up the ticker symbol using **list indexing** (`crypto_symbols[selected_index]`), then fetch `baseline_price_usd` from the dictionary. A key detail here is that we avoided indexing the dictionary directly with the integer, which would cause a `KeyError`.
+> *(Slide 9)* To conclude, `cryptoDashboard` is a fast, accurate, dependency-free CLI tool. In the future, we can add live CoinGecko API pricing, `try/except` input validation, multi-currency support (`INR`, `EUR`), and portfolio charts.
 >
-> For the current price, we use **`float()`** instead of `int()` so users can enter decimal values—this is essential for coins like `ADA` ($0.3312) and `DOGE` ($0.1172), as well as cents on `BTC`.
->
-> Finally, we compute `price_increase_usd` by subtracting the baseline from the current price, and `percentage_increase` as `(price_increase_usd / baseline_price_usd) * 100`. Both values are formatted to two decimal places using Python **f-strings** (`:.2f`).
->
-> That completes our presentation. Thank you, and we are happy to take any questions!"
+> *(Slide 10)* Here are our references, including the Python 3.14 documentation and CoinMarketCap baseline data. Thank you for your attention—we are happy to take any questions!"
 
 ---
 
 ## Quick Pacing Checklist
-| Speaker | Role | Time Slot | Duration |
-| :--- | :--- | :---: | :---: |
-| **Speaker 1** | Problem, Objective, Coin List | `0:00 – 1:40` | 1m 40s |
-| **Speaker 2** | User Flow, Demo Output, Conclusion | `1:40 – 3:20` | 1m 40s |
-| **Speaker 3** | Dict/List Lookup, `enumerate`, `float`, Formulas | `3:20 – 5:00` | 1m 40s |
-| **Total** | | **`0:00 – 5:00`** | **5m 00s** |
+| Order | Speaker | Role | Slides Covered | Time Slot | Duration |
+| :---: | :--- | :--- | :---: | :---: | :---: |
+| 1 | **CHIRAG .M** (`1BM26CD089`) | Intro, Objectives, Coin List | Slides 1–3 | `0:00 – 1:40` | 1m 40s |
+| 2 | **Gagana m** (`1BM26CD165`) | Python Concepts, Flowchart, Code | Slides 4–6 | `1:40 – 3:20` | 1m 40s |
+| 3 | **Himanshu** (`1BM26CD119`) | Outputs, Live Demo, Conclusion & Refs | Slides 7–10 | `3:20 – 5:00` | 1m 40s |
+| **Total** | **All 3 Members** | **10 Slides** | **`0:00 – 5:00`** | **5m 00s** |

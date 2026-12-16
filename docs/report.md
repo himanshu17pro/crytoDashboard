@@ -19,9 +19,9 @@ in
 
 | Sl. No. | Student Name | USN |
 | :---: | :--- | :--- |
-| 1 | *[Team Member 1 Name]* | *[USN 1]* |
-| 2 | *[Team Member 2 Name]* | *[USN 2]* |
-| 3 | *[Team Member 3 Name]* | *[USN 3]* |
+| 1 | CHIRAG .M | 1BM26CD089 |
+| 2 | Himanshu | 1BM26CD119 |
+| 3 | Gagana m | 1BM26CD165 |
 
 **Department of Computer Science and Engineering (Data Science)**  
 B.M.S. College of Engineering  
@@ -41,13 +41,13 @@ Bull Temple Road, Basavanagudi, Bangalore – 560 019
 
 </div>
 
-We, **[*Team Member 1 Name*, *Team Member 2 Name*, and *Team Member 3 Name*]**, students of **1st Semester, B.E.**, Department of **CSE (DS)**, B.M.S. College of Engineering, Bangalore, hereby declare that this AAT Project entitled **"Cryptocurrency Price Change Calculator (`cryptoDashboard`)"** has been carried out in the Department of CSE (DS), B.M.S. College of Engineering, Bangalore during the academic semester **SEPT 2026 – JAN 2027**. We also declare that, to the best of our knowledge and belief, the AAT Project report is not part of any other report submitted by any other students.
+We, **CHIRAG .M, Himanshu, and Gagana m**, students of **1st Semester, B.E.**, Department of **CSE (DS)**, B.M.S. College of Engineering, Bangalore, hereby declare that this AAT Project entitled **"Cryptocurrency Price Change Calculator (`cryptoDashboard`)"** has been carried out in the Department of CSE (DS), B.M.S. College of Engineering, Bangalore during the academic semester **SEPT 2026 – JAN 2027**. We also declare that, to the best of our knowledge and belief, the AAT Project report is not part of any other report submitted by any other students.
 
 | Sl. No. | Student Name | Student Signature |
 | :---: | :--- | :--- |
-| 1 | *[Team Member 1 Name]* | ______________________ |
-| 2 | *[Team Member 2 Name]* | ______________________ |
-| 3 | *[Team Member 3 Name]* | ______________________ |
+| 1 | CHIRAG .M | ______________________ |
+| 2 | Himanshu | ______________________ |
+| 3 | Gagana m | ______________________ |
 
 ---
 
@@ -60,7 +60,7 @@ We, **[*Team Member 1 Name*, *Team Member 2 Name*, and *Team Member 3 Name*]**, 
 
 </div>
 
-This is to certify that the project report entitled **"Cryptocurrency Price Change Calculator (`cryptoDashboard`)"** is a bonafide work carried out by ***[Team Member 1 Name]*** (USN: *[USN 1]*), ***[Team Member 2 Name]*** (USN: *[USN 2]*), and ***[Team Member 3 Name]*** (USN: *[USN 3]*), in partial fulfillment of the requirements for the course **Programming Language Course (IPP)** during the academic year **2026–2027**.
+This is to certify that the project report entitled **"Cryptocurrency Price Change Calculator (`cryptoDashboard`)"** is a bonafide work carried out by **CHIRAG .M** (USN: `1BM26CD089`), **Himanshu** (USN: `1BM26CD119`), and **Gagana m** (USN: `1BM26CD165`), in partial fulfillment of the requirements for the course **Programming Language Course (IPP)** during the academic year **2026–2027**.
 
 The work presented in this report is carried out under my guidance and supervision. To the best of my knowledge, the work reported herein is original and has been completed satisfactorily by the students.
 
