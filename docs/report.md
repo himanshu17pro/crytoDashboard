@@ -1,32 +1,30 @@
 <div align="center">
 
-# B.M.S. COLLEGE OF ENGINEERING, BENGALURU
-**Autonomous Institute, Affiliated to VTU**
+# BMS COLLEGE OF ENGINEERING
+Bull Temple Road, Basavanagudi, Bengaluru – 560019  
+**DEPARTMENT OF CSE (DATA SCIENCE)**
 
 ---
 
-## PYTHON AAT
-### Report on
-# **Cryptocurrency Price Change Calculator (`cryptoDashboard`)**
+### **PROJECT REPORT**
+on
 
-*Submitted in partial fulfillment of the requirements for AAT*
+# **CRYPTOCURRENCY PRICE CHANGE CALCULATOR**
+A Python Programming Project (Alternative Assessment Tool)
 
-**Bachelor of Engineering**  
-in  
-**Computer Science and Engineering (Data Science)**
+### **Submitted by**
+Chirag .M – 1BM26CD089  
+Himanshu – 1BM26CD119  
+Gagana m – 1BM26CD165  
 
-### Submitted by:
+Section: CJ
 
-| Sl. No. | Student Name | USN |
-| :---: | :--- | :--- |
-| 1 | Chirag .M | 1BM26CD089 |
-| 2 | Himanshu | 1BM26CD119 |
-| 3 | Gagana m | 1BM26CD165 |
+### **Under the guidance of**
+Prerana B  
+Assistant Professor  
+Dept. of CSE (DS), BMSCE  
 
-**Department of Computer Science and Engineering (Data Science)**  
-B.M.S. College of Engineering  
-Bull Temple Road, Basavanagudi, Bangalore – 560 019  
-**2026–2027**
+**Academic Year 2026–27**
 
 </div>
 
